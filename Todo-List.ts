@@ -109,7 +109,7 @@ app.patch("/update-todo/:id", async (req: Request, res: Response) => {
   }
 });
 
-app.delete("/delete-todo:id", async (req: Request, res: Response) => {
+app.delete("/delete-todo/:id", async (req: Request, res: Response) => {
   try {
     const { id } = req.params;
     const deleted = await Todo.findByIdAndDelete(id);
